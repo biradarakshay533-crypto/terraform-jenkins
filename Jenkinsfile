@@ -1,12 +1,9 @@
 pipeline {
     agent any
-    pipeline {
-    agent any
     environment {
         TF_VAR_env_name     = 'qa'
         TF_VAR_build_number = "${env.BUILD_NUMBER}"
     }
-    stages {
     stages {
         stage('Init') {
             steps {
